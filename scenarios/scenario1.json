@@ -1,0 +1,36 @@
+{
+  "name": "Scénario 1 - profil complet",
+  "profile": {
+    "credentials": [
+      {
+        "site": "forum-fictif.test",
+        "user": "alice_fictive",
+        "password": "******"
+      },
+      {
+        "site": "boutique-fictive.test",
+        "user": "bob_fictif",
+        "password": "******"
+      },
+      {
+        "site": "cours-fictifs.test",
+        "user": "etudiant_demo",
+        "password": "******"
+      }
+    ],
+    "cookies": [
+      { "domain": "forum-fictif.test", "name": "session_demo" },
+      { "domain": "boutique-fictive.test", "name": "panier_demo" },
+      { "domain": "meteo-fictive.test", "name": "langue" },
+      { "domain": "cours-fictifs.test", "name": "theme" }
+    ],
+    "history": [
+      { "url": "https://forum-fictif.test/accueil" },
+      { "url": "https://boutique-fictive.test/produits" },
+      { "url": "https://cours-fictifs.test/securite" },
+      { "url": "https://meteo-fictive.test/tunis" },
+      { "url": "https://forum-fictif.test/messages" }
+    ]
+  },
+  "files": ["F01", "F02", "F03", "F04", "F05"]
+}

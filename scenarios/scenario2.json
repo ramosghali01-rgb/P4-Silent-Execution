@@ -1,0 +1,23 @@
+{
+  "name": "Scénario 2 - catégorie cookies absente",
+  "profile": {
+    "credentials": [
+      {
+        "site": "forum-fictif.test",
+        "user": "alice_fictive",
+        "password": "******"
+      },
+      {
+        "site": "cours-fictifs.test",
+        "user": "etudiant_demo",
+        "password": "******"
+      }
+    ],
+    "history": [
+      { "url": "https://forum-fictif.test/accueil" },
+      { "url": "https://cours-fictifs.test/securite" },
+      { "url": "https://meteo-fictive.test/tunis" }
+    ]
+  },
+  "files": ["F01", "F02", "F03"]
+}
